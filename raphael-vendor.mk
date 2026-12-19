@@ -159,9 +159,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/raphael/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin
 
 PRODUCT_PACKAGES += \
-    audio.primary.msmnile \
     vendor.qti.hardware.audiohalext@1.0-impl \
-    liba2dpoffload \
     libadm \
     libaudio_log_utils \
     libaudioconfigstore \
@@ -169,7 +167,6 @@ PRODUCT_PACKAGES += \
     libaudioroute_ext \
     libdrc \
     libhdmipassthru \
-    libresampler \
     libssrec \
     libsurround_3mic_proc \
     vendor.qti.hardware.audiohalext@1.0 \
